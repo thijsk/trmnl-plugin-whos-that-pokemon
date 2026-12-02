@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-01T00:27:32.146152",
+  "timestamp": "2026-12-02T09:33:32.393207",
   "pokemon_data": {
-    "id": "0851",
-    "name": "Centiskorch",
-    "types": "Fire, Bug",
-    "species": "Radiator Pok\u00e9mon",
-    "height": "3.0 m",
-    "weight": "120.0 kg",
-    "abilities": "Flash-Fire, White-Smoke, Flame-Body",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/851.png"
+    "id": "0873",
+    "name": "Frosmoth",
+    "types": "Ice, Bug",
+    "species": "Frost Moth Pok\u00e9mon",
+    "height": "1.3 m",
+    "weight": "42.0 kg",
+    "abilities": "Shield-Dust, Ice-Scales",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/873.png"
   }
 }
