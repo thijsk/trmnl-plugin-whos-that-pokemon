@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-02T09:33:32.393207",
+  "timestamp": "2026-12-03T13:56:35.588184",
   "pokemon_data": {
-    "id": "0873",
-    "name": "Frosmoth",
-    "types": "Ice, Bug",
-    "species": "Frost Moth Pok\u00e9mon",
-    "height": "1.3 m",
-    "weight": "42.0 kg",
-    "abilities": "Shield-Dust, Ice-Scales",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/873.png"
+    "id": "0687",
+    "name": "Malamar",
+    "types": "Dark, Psychic",
+    "species": "Overturning Pok\u00e9mon",
+    "height": "1.5 m",
+    "weight": "47.0 kg",
+    "abilities": "Contrary, Suction-Cups, Infiltrator",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/687.png"
   }
 }
