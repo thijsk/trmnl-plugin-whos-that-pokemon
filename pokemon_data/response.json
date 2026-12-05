@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-04T19:57:25.682986",
+  "timestamp": "2026-12-05T19:36:12.509405",
   "pokemon_data": {
-    "id": "0642",
-    "name": "Thundurus-Incarnate",
-    "types": "Electric, Flying",
-    "species": "Bolt Strike Pok\u00e9mon",
-    "height": "1.5 m",
-    "weight": "61.0 kg",
-    "abilities": "Prankster, Defiant",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/642.png"
+    "id": "0451",
+    "name": "Skorupi",
+    "types": "Poison, Bug",
+    "species": "Scorpion Pok\u00e9mon",
+    "height": "0.8 m",
+    "weight": "12.0 kg",
+    "abilities": "Battle-Armor, Sniper, Keen-Eye",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/451.png"
   }
 }
