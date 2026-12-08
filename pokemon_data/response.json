@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-08T00:51:43.211243",
+  "timestamp": "2026-12-08T22:40:24.880291",
   "pokemon_data": {
-    "id": "0367",
-    "name": "Huntail",
-    "types": "Water",
-    "species": "Deep Sea Pok\u00e9mon",
-    "height": "1.7 m",
-    "weight": "27.0 kg",
-    "abilities": "Swift-Swim, Water-Veil",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/367.png"
+    "id": "0837",
+    "name": "Rolycoly",
+    "types": "Rock",
+    "species": "Coal Pok\u00e9mon",
+    "height": "0.3 m",
+    "weight": "12.0 kg",
+    "abilities": "Steam-Engine, Heatproof, Flash-Fire",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/837.png"
   }
 }
