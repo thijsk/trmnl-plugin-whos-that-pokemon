@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-08T22:40:24.880291",
+  "timestamp": "2026-12-10T01:49:33.366859",
   "pokemon_data": {
-    "id": "0837",
-    "name": "Rolycoly",
-    "types": "Rock",
-    "species": "Coal Pok\u00e9mon",
-    "height": "0.3 m",
-    "weight": "12.0 kg",
-    "abilities": "Steam-Engine, Heatproof, Flash-Fire",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/837.png"
+    "id": "0955",
+    "name": "Flittle",
+    "types": "Psychic",
+    "species": "Frill Pok\u00e9mon",
+    "height": "0.2 m",
+    "weight": "1.5 kg",
+    "abilities": "Anticipation, Frisk, Speed-Boost",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/955.png"
   }
 }
