@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-13T03:23:13.903941",
+  "timestamp": "2026-12-14T02:43:21.953573",
   "pokemon_data": {
-    "id": "0462",
-    "name": "Magnezone",
-    "types": "Electric, Steel",
-    "species": "Magnet Area Pok\u00e9mon",
-    "height": "1.2 m",
-    "weight": "180.0 kg",
-    "abilities": "Magnet-Pull, Sturdy, Analytic",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/462.png"
+    "id": "0436",
+    "name": "Bronzor",
+    "types": "Steel, Psychic",
+    "species": "Bronze Pok\u00e9mon",
+    "height": "0.5 m",
+    "weight": "60.5 kg",
+    "abilities": "Levitate, Heatproof, Heavy-Metal",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/436.png"
   }
 }
