@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-14T02:43:21.953573",
+  "timestamp": "2026-12-15T08:59:14.950305",
   "pokemon_data": {
-    "id": "0436",
-    "name": "Bronzor",
-    "types": "Steel, Psychic",
-    "species": "Bronze Pok\u00e9mon",
-    "height": "0.5 m",
-    "weight": "60.5 kg",
-    "abilities": "Levitate, Heatproof, Heavy-Metal",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/436.png"
+    "id": "0480",
+    "name": "Uxie",
+    "types": "Psychic",
+    "species": "Knowledge Pok\u00e9mon",
+    "height": "0.3 m",
+    "weight": "0.3 kg",
+    "abilities": "Levitate",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/480.png"
   }
 }
