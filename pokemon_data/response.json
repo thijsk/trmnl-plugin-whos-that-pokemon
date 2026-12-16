@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-15T08:59:14.950305",
+  "timestamp": "2026-12-16T05:17:22.279660",
   "pokemon_data": {
-    "id": "0480",
-    "name": "Uxie",
-    "types": "Psychic",
-    "species": "Knowledge Pok\u00e9mon",
+    "id": "0010",
+    "name": "Caterpie",
+    "types": "Bug",
+    "species": "Worm Pok\u00e9mon",
     "height": "0.3 m",
-    "weight": "0.3 kg",
-    "abilities": "Levitate",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/480.png"
+    "weight": "2.9 kg",
+    "abilities": "Shield-Dust, Run-Away",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10.png"
   }
 }
