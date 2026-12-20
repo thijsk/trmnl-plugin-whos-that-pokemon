@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-19T16:06:31.226933",
+  "timestamp": "2026-12-20T16:23:49.256930",
   "pokemon_data": {
-    "id": "0073",
-    "name": "Tentacruel",
-    "types": "Water, Poison",
-    "species": "Jellyfish Pok\u00e9mon",
-    "height": "1.6 m",
-    "weight": "55.0 kg",
-    "abilities": "Clear-Body, Liquid-Ooze, Rain-Dish",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/73.png"
+    "id": "0136",
+    "name": "Flareon",
+    "types": "Fire",
+    "species": "Flame Pok\u00e9mon",
+    "height": "0.9 m",
+    "weight": "25.0 kg",
+    "abilities": "Flash-Fire, Guts",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/136.png"
   }
 }
