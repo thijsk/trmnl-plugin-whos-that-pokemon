@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-20T16:23:49.256930",
+  "timestamp": "2026-12-21T20:29:12.661551",
   "pokemon_data": {
-    "id": "0136",
-    "name": "Flareon",
-    "types": "Fire",
-    "species": "Flame Pok\u00e9mon",
-    "height": "0.9 m",
-    "weight": "25.0 kg",
-    "abilities": "Flash-Fire, Guts",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/136.png"
+    "id": "0678",
+    "name": "Meowstic-Male",
+    "types": "Psychic",
+    "species": "Constraint Pok\u00e9mon",
+    "height": "0.6 m",
+    "weight": "8.5 kg",
+    "abilities": "Keen-Eye, Infiltrator, Prankster",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/678.png"
   }
 }
