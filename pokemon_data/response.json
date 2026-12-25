@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-24T17:58:25.582181",
+  "timestamp": "2026-12-25T17:58:49.167934",
   "pokemon_data": {
-    "id": "0377",
-    "name": "Regirock",
-    "types": "Rock",
-    "species": "Rock Peak Pok\u00e9mon",
-    "height": "1.7 m",
-    "weight": "230.0 kg",
-    "abilities": "Clear-Body, Sturdy",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/377.png"
+    "id": "0310",
+    "name": "Manectric",
+    "types": "Electric",
+    "species": "Discharge Pok\u00e9mon",
+    "height": "1.5 m",
+    "weight": "40.2 kg",
+    "abilities": "Static, Lightning-Rod, Minus",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/310.png"
   }
 }
