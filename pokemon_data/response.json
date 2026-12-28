@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-27T17:32:32.934181",
+  "timestamp": "2026-12-28T21:44:05.016631",
   "pokemon_data": {
-    "id": "1024",
-    "name": "Terapagos",
-    "types": "Normal",
-    "species": "Tera Pok\u00e9mon",
-    "height": "0.2 m",
-    "weight": "6.5 kg",
-    "abilities": "Tera-Shift",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1024.png"
+    "id": "0784",
+    "name": "Kommo-O",
+    "types": "Dragon, Fighting",
+    "species": "Scaly Pok\u00e9mon",
+    "height": "1.6 m",
+    "weight": "78.2 kg",
+    "abilities": "Bulletproof, Soundproof, Overcoat",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/784.png"
   }
 }
