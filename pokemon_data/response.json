@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-30T18:46:39.958910",
+  "timestamp": "2026-12-31T19:08:05.737548",
   "pokemon_data": {
-    "id": "0996",
-    "name": "Frigibax",
-    "types": "Dragon, Ice",
-    "species": "Ice Fin Pok\u00e9mon",
-    "height": "0.5 m",
-    "weight": "17.0 kg",
-    "abilities": "Thermal-Exchange, Ice-Body",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/996.png"
+    "id": "0590",
+    "name": "Foongus",
+    "types": "Grass, Poison",
+    "species": "Mushroom Pok\u00e9mon",
+    "height": "0.2 m",
+    "weight": "1.0 kg",
+    "abilities": "Effect-Spore, Regenerator",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/590.png"
   }
 }
