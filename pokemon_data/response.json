@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-31T19:08:05.737548",
+  "timestamp": "2027-01-01T19:08:08.516515",
   "pokemon_data": {
-    "id": "0590",
-    "name": "Foongus",
-    "types": "Grass, Poison",
-    "species": "Mushroom Pok\u00e9mon",
-    "height": "0.2 m",
-    "weight": "1.0 kg",
-    "abilities": "Effect-Spore, Regenerator",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/590.png"
+    "id": "0015",
+    "name": "Beedrill",
+    "types": "Bug, Poison",
+    "species": "Poison Bee Pok\u00e9mon",
+    "height": "1.0 m",
+    "weight": "29.5 kg",
+    "abilities": "Swarm, Sniper",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/15.png"
   }
 }
